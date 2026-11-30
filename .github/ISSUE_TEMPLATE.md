@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - November 29, 2026
+title: Latest 15 Papers - November 30, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -26,6 +26,7 @@ labels: documentation
 ## millimeter wave radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v1)** | 2026-11-27 | <details><summary>16 pa...</summary><p>16 pages (10 pages main text + 6 pages supplementary material), 7 figures, 10 tables</p></details> |
 | **[DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching](https://arxiv.org/abs/2611.34453v1)** | 2026-11-25 |  |
 | **[PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113v1)** | 2026-11-24 | <details><summary>11 pa...</summary><p>11 pages, 6 figures, 4 tables</p></details> |
 | **[RadarOSV: Unified 3D Scene and Motion Perception from mmWave Radars](https://arxiv.org/abs/2611.30078v1)** | 2026-11-23 |  |
@@ -40,7 +41,6 @@ labels: documentation
 | **[mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar](https://arxiv.org/abs/2609.34220v2)** | 2026-09-30 |  |
 | **[LoCal-RIO: Radar-Inertial Odometry with Loop-Closure IMU Bias Calibration](https://arxiv.org/abs/2603.14109v4)** | 2026-09-18 | 8 pages, 8 figures |
 | **[4D Radar Perception Algorithms for Autonomous Driving: A Review](https://arxiv.org/abs/2609.19216v1)** | 2026-09-16 | <details><summary>12 pa...</summary><p>12 pages, 9 figures, 5 tables. Submitted to IEEE Sensors Journal</p></details> |
-| **[ReRadar: Robust Radar Global Localization via Rotation-Equivariant Descriptor Learning](https://arxiv.org/abs/2609.18092v1)** | 2026-09-16 | <details><summary>9 pag...</summary><p>9 pages, 8 figures. Under review</p></details> |
 
 ## FMCW radar
 | **Title** | **Date** | **Comment** |
@@ -64,6 +64,7 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v1)** | 2026-11-27 | <details><summary>16 pa...</summary><p>16 pages (10 pages main text + 6 pages supplementary material), 7 figures, 10 tables</p></details> |
 | **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v1)** | 2026-11-25 |  |
 | **[The Radar-based Activities of Daily Living (R-ADL) Dataset](https://arxiv.org/abs/2611.33088v1)** | 2026-11-24 |  |
 | **[Safety-Tiered ISAC Scheduling with History-Aware Value of Information for V2X Networks](https://arxiv.org/abs/2611.30420v1)** | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at the 2026 IEEE 1st Annual Integrated Sensing and Communication Conference (ISAC) in the current form, Lisbon, 16-18 Nov. 2026. 6 pages and 5 figures</p></details> |
@@ -78,7 +79,6 @@ labels: documentation
 | **[Short Blocks, Fast Sensing: Finite Blocklength Tradeoffs in RIS-Assisted ISAC](https://arxiv.org/abs/2511.02673v3)** | 2026-10-11 | <details><summary>6 pag...</summary><p>6 pages, 3 figures, accepted at IEEE ISAC 2026</p></details> |
 | **[Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion](https://arxiv.org/abs/2607.03111v2)** | 2026-10-09 | <details><summary>Accep...</summary><p>Accepted and published in IEEE Transactions on Mobile Computing. This version incorporates the revisions made during peer review</p></details> |
 | **[Fundamental CRB-Rate Tradeoff of Rydberg Atomic Receivers for Integrated Sensing and Communication](https://arxiv.org/abs/2610.08696v1)** | 2026-10-06 |  |
-| **[Joint Target-Tag Estimation in Ambient Backscatter-Based ISAC](https://arxiv.org/abs/2610.05019v1)** | 2026-10-04 |  |
 
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
@@ -106,6 +106,7 @@ labels: documentation
 | **[Path-Aware Fusion of Infrastructure RF Sensing and Robot Perception in a Live Robotic Digital Twin](https://arxiv.org/abs/2611.27497v1)** | 2026-11-20 |  |
 | **[Graph-XGB: A Hybrid GNN Framework for Outdoor-to-Indoor 5G Signal Reconstruction via Aerial-Only UAV RF Sensing](https://arxiv.org/abs/2611.26828v1)** | 2026-11-19 | <details><summary>20 pa...</summary><p>20 pages, 8 figures, 3 tables. Accepted manuscript of a chapter published in BESC 2026, Lecture Notes in Computer Science 17175 (Springer, 2027)</p></details> |
 | **[Joint RF-VLP Position and Velocity Tracking: Bayesian Estimation and Performance Analysis](https://arxiv.org/abs/2611.19120v1)** | 2026-11-14 | <details><summary>13 pa...</summary><p>13 page, 8 figures, this work has been submitted to the IEEE for possible publication</p></details> |
+| **[PRISM: Propagation-based RF Indoor Sensing and Material Detection using Mobile Transmitter](https://arxiv.org/abs/2611.35001v1)** | 2026-11-13 | 19 Pages |
 | **[Self-Supervised Doppler-Guided RF Odometry](https://arxiv.org/abs/2610.39005v1)** | 2026-10-28 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
 | **[Passive RF Sensing for People Counting with Dense IoT Networks](https://arxiv.org/abs/2610.29633v1)** | 2026-10-21 |  |
 | **[RF-Agent: Hierarchical Language-Agent Control for Instruction-Conditioned Active Spectrum Sensing](https://arxiv.org/abs/2610.05485v1)** | 2026-10-04 |  |
@@ -116,7 +117,6 @@ labels: documentation
 | **[An Optical Pathway to Movable Rydberg Atomic Quantum Receivers](https://arxiv.org/abs/2608.30718v1)** | 2026-08-31 |  |
 | **[A comparison between ceiling-mounted FMCW, IR-UWB and Wi-Fi radar for in-bedroom human activity monitoring and sleep interruption detection](https://arxiv.org/abs/2608.20322v1)** | 2026-08-20 | <details><summary>This ...</summary><p>This paper has been submitted to IEEE Access Journal and is currently undergoing review</p></details> |
 | **[OFDM-ISAC over Data Payloads: MSE Analysis, Constellation Design, and Experimentation](https://arxiv.org/abs/2608.15564v1)** | 2026-08-16 | 13 pages, 12 figures |
-| **[RFCheck: Synthetic RF Sensing Data Can Fail Measurement Consistency](https://arxiv.org/abs/2608.09676v1)** | 2026-08-10 |  |
 
 ## radar gesture
 | **Title** | **Date** | **Comment** |
