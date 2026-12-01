@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - November 30, 2026
+title: Latest 15 Papers - December 02, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -64,6 +64,8 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Microwave Linear Analog Computer (MiLAC)-Aided MIMO Radar Sensing: Transmit Beamforming Design and DoA Estimation](https://arxiv.org/abs/2605.21020v2)** | 2026-11-30 | <details><summary>Submi...</summary><p>Submitted to IEEE journal</p></details> |
+| **[Ambiguity-Optimized Mirabbasi-Martin Filter for Radar Sensing Using Zak-OTFS](https://arxiv.org/abs/2611.38595v1)** | 2026-11-28 | <details><summary>Submi...</summary><p>Submitted to IEEE for possible publication</p></details> |
 | **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v1)** | 2026-11-27 | <details><summary>16 pa...</summary><p>16 pages (10 pages main text + 6 pages supplementary material), 7 figures, 10 tables</p></details> |
 | **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v1)** | 2026-11-25 |  |
 | **[The Radar-based Activities of Daily Living (R-ADL) Dataset](https://arxiv.org/abs/2611.33088v1)** | 2026-11-24 |  |
@@ -77,8 +79,6 @@ labels: documentation
 | **[mmPencil: Toward Writing-Style-Independent In-Air Handwriting Recognition via mmWave Radar and Large Vision-Language Model](https://arxiv.org/abs/2610.23419v1)** | 2026-10-16 | <details><summary>Publi...</summary><p>Published in ACM IMWUT, Vol. 9, No. 3, Article 81, 2025; presented at ACM UbiComp 2025. 30 pages</p></details> |
 | **[Statistical Ambiguity-Function-Aware Joint Beamforming and Subcarrier Allocation for MIMO-OFDM ISAC under Random Symbols](https://arxiv.org/abs/2610.21888v1)** | 2026-10-15 | <details><summary>13 pa...</summary><p>13 pages, 9 figures. Submitted to IEEE Transactions on Wireless Communications</p></details> |
 | **[Short Blocks, Fast Sensing: Finite Blocklength Tradeoffs in RIS-Assisted ISAC](https://arxiv.org/abs/2511.02673v3)** | 2026-10-11 | <details><summary>6 pag...</summary><p>6 pages, 3 figures, accepted at IEEE ISAC 2026</p></details> |
-| **[Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion](https://arxiv.org/abs/2607.03111v2)** | 2026-10-09 | <details><summary>Accep...</summary><p>Accepted and published in IEEE Transactions on Mobile Computing. This version incorporates the revisions made during peer review</p></details> |
-| **[Fundamental CRB-Rate Tradeoff of Rydberg Atomic Receivers for Integrated Sensing and Communication](https://arxiv.org/abs/2610.08696v1)** | 2026-10-06 |  |
 
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
