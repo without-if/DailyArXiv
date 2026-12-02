@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 02, 2026
+title: Latest 15 Papers - December 03, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -26,7 +26,7 @@ labels: documentation
 ## millimeter wave radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v1)** | 2026-11-27 | <details><summary>16 pa...</summary><p>16 pages (10 pages main text + 6 pages supplementary material), 7 figures, 10 tables</p></details> |
+| **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v2)** | 2026-11-30 | <details><summary>18 pa...</summary><p>18 pages including supplementary material. Code: https://github.com/rtb-1005/Homer. v2: revised abstract; room median heatmaps (horizontal and vertical) moved to Sec. IV; discussion merged into Sec. V; code link added</p></details> |
 | **[DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching](https://arxiv.org/abs/2611.34453v1)** | 2026-11-25 |  |
 | **[PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113v1)** | 2026-11-24 | <details><summary>11 pa...</summary><p>11 pages, 6 figures, 4 tables</p></details> |
 | **[RadarOSV: Unified 3D Scene and Motion Perception from mmWave Radars](https://arxiv.org/abs/2611.30078v1)** | 2026-11-23 |  |
@@ -64,9 +64,9 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v2)** | 2026-11-30 | <details><summary>18 pa...</summary><p>18 pages including supplementary material. Code: https://github.com/rtb-1005/Homer. v2: revised abstract; room median heatmaps (horizontal and vertical) moved to Sec. IV; discussion merged into Sec. V; code link added</p></details> |
 | **[Microwave Linear Analog Computer (MiLAC)-Aided MIMO Radar Sensing: Transmit Beamforming Design and DoA Estimation](https://arxiv.org/abs/2605.21020v2)** | 2026-11-30 | <details><summary>Submi...</summary><p>Submitted to IEEE journal</p></details> |
 | **[Ambiguity-Optimized Mirabbasi-Martin Filter for Radar Sensing Using Zak-OTFS](https://arxiv.org/abs/2611.38595v1)** | 2026-11-28 | <details><summary>Submi...</summary><p>Submitted to IEEE for possible publication</p></details> |
-| **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v1)** | 2026-11-27 | <details><summary>16 pa...</summary><p>16 pages (10 pages main text + 6 pages supplementary material), 7 figures, 10 tables</p></details> |
 | **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v1)** | 2026-11-25 |  |
 | **[The Radar-based Activities of Daily Living (R-ADL) Dataset](https://arxiv.org/abs/2611.33088v1)** | 2026-11-24 |  |
 | **[Safety-Tiered ISAC Scheduling with History-Aware Value of Information for V2X Networks](https://arxiv.org/abs/2611.30420v1)** | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at the 2026 IEEE 1st Annual Integrated Sensing and Communication Conference (ISAC) in the current form, Lisbon, 16-18 Nov. 2026. 6 pages and 5 figures</p></details> |
