@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 03, 2026
+title: Latest 15 Papers - December 04, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -64,10 +64,10 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v2)** | 2026-12-01 |  |
 | **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v2)** | 2026-11-30 | <details><summary>18 pa...</summary><p>18 pages including supplementary material. Code: https://github.com/rtb-1005/Homer. v2: revised abstract; room median heatmaps (horizontal and vertical) moved to Sec. IV; discussion merged into Sec. V; code link added</p></details> |
 | **[Microwave Linear Analog Computer (MiLAC)-Aided MIMO Radar Sensing: Transmit Beamforming Design and DoA Estimation](https://arxiv.org/abs/2605.21020v2)** | 2026-11-30 | <details><summary>Submi...</summary><p>Submitted to IEEE journal</p></details> |
 | **[Ambiguity-Optimized Mirabbasi-Martin Filter for Radar Sensing Using Zak-OTFS](https://arxiv.org/abs/2611.38595v1)** | 2026-11-28 | <details><summary>Submi...</summary><p>Submitted to IEEE for possible publication</p></details> |
-| **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v1)** | 2026-11-25 |  |
 | **[The Radar-based Activities of Daily Living (R-ADL) Dataset](https://arxiv.org/abs/2611.33088v1)** | 2026-11-24 |  |
 | **[Safety-Tiered ISAC Scheduling with History-Aware Value of Information for V2X Networks](https://arxiv.org/abs/2611.30420v1)** | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at the 2026 IEEE 1st Annual Integrated Sensing and Communication Conference (ISAC) in the current form, Lisbon, 16-18 Nov. 2026. 6 pages and 5 figures</p></details> |
 | **[Precision Coexistence: Angular-Spectral Region Constrained Waveform Design for MIMO-ISAC](https://arxiv.org/abs/2610.29364v2)** | 2026-11-21 | <details><summary>Paper...</summary><p>Paper accepted for presentation at IEEE Conference on Integrated Sensing and Communications 2026</p></details> |
@@ -83,6 +83,9 @@ labels: documentation
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[OctoSense: Building a Unified Ecosystem for Open-Source Wireless Sensing](https://arxiv.org/abs/2610.12405v2)** | 2026-12-02 | <details><summary>12 pa...</summary><p>12 pages, 12 figures, 4 tables. Accepted to ACM/IEEE SenSys 2027</p></details> |
+| **[Environment-Aware Near-Field Channel Estimation in XL-MIMO ISAC Systems: Exploiting Channel Knowledge Maps and Wireless Sensing](https://arxiv.org/abs/2612.03492v1)** | 2026-12-02 |  |
+| **[Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor](https://arxiv.org/abs/2612.03464v1)** | 2026-12-02 | <details><summary>Proje...</summary><p>Project page: https://lixin.ai/Radio2Map</p></details> |
 | **[Spoofing Wireless Sensing with Metasurface-based Physical Deepfakes](https://arxiv.org/abs/2611.32386v2)** | 2026-11-25 |  |
 | **[Low Probability of Target Detection in Wireless Sensing by Harnessing Reconfigurable-antenna based Reflectors](https://arxiv.org/abs/2611.16103v1)** | 2026-11-11 |  |
 | **[An Overview on Multimodal Wireless and Visual Sensing for Environment Reconstruction: Opportunities and Challenges](https://arxiv.org/abs/2611.10516v1)** | 2026-11-07 |  |
@@ -92,12 +95,9 @@ labels: documentation
 | **[Memento: Communicating Sensor Observations Through Shared Memory](https://arxiv.org/abs/2610.19227v1)** | 2026-10-13 |  |
 | **[A Hardware-Partitioned micro-ROS Mini-Vehicle for Operator-Supervised Neural Driving](https://arxiv.org/abs/2610.15966v1)** | 2026-10-11 |  |
 | **[MSE Minimization for Movable Antenna Enhanced Wireless Sensing via Array Geometry Optimization](https://arxiv.org/abs/2610.14882v1)** | 2026-10-10 |  |
-| **[OctoSense: Building a Unified Ecosystem for Open-Source Wireless Sensing](https://arxiv.org/abs/2610.12405v1)** | 2026-10-08 | 17 pages |
 | **[Movable Antenna-Enabled Multi-Target Sensing: Sidelobe Suppression via Position Optimization](https://arxiv.org/abs/2610.08008v1)** | 2026-10-06 |  |
 | **[Agentic RF Intelligence: Multi-Timescale 6G Sensing and Reasoning with On-Device Foundation Models](https://arxiv.org/abs/2610.03139v1)** | 2026-10-02 | <details><summary>Accep...</summary><p>Accepted at the NeurIPS 2026 Workshop on On-Device Intelligence: Foundation Models under Real-World Constraints</p></details> |
 | **[From WPT to Encrypted Telemetry: A Battery-Free Backscattering-based Polarimetric Wireless Sensor](https://arxiv.org/abs/2609.29214v1)** | 2026-09-24 |  |
-| **[Antenna Placement for Monostatic Near-Field Wireless Sensing](https://arxiv.org/abs/2609.18003v1)** | 2026-09-16 | 13 pages, 8 figures |
-| **[A New Backscattering Dual-Polarized Rectenna for Wireless Power Transfer and IoT Applications](https://arxiv.org/abs/2609.08833v1)** | 2026-09-08 |  |
 
 ## RF sensing
 | **Title** | **Date** | **Comment** |
@@ -149,6 +149,7 @@ labels: documentation
 ## radar point cloud
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Occam's Radar: Relaxed Spectral Point Clouds for Unified Radar Perception](https://arxiv.org/abs/2612.03962v1)** | 2026-12-02 |  |
 | **[RaDiVe: Robust 4D Radar Odometry with Distance-Bounded NDT and Velocity-Discrepancy Point Uncertainty](https://arxiv.org/abs/2607.28045v2)** | 2026-11-17 | <details><summary>8 pag...</summary><p>8 pages, 8 figures, 8 tables</p></details> |
 | **[A2A-UAV: A Multimodal Air-to-Air Dataset for UAV Detection and Identification](https://arxiv.org/abs/2611.21311v1)** | 2026-11-16 | 27 pages, 9 figures |
 | **[DRaGAN: Dynamic Graph Attention Network for Multi-Radar Point Cloud Encoding in Automotive Radar Perception](https://arxiv.org/abs/2611.21162v1)** | 2026-11-16 | <details><summary>Accep...</summary><p>Accepted to 2027 IEEE/SICE International Symposium on System Integration (SII)</p></details> |
@@ -163,7 +164,6 @@ labels: documentation
 | **[DiFF: Doppler-informed Flow Matching for Human Motion Flow](https://arxiv.org/abs/2609.39098v1)** | 2026-09-30 | <details><summary>IEEE/...</summary><p>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. Code: https://github.com/keroseus/DiFF</p></details> |
 | **[mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar](https://arxiv.org/abs/2609.34220v2)** | 2026-09-30 |  |
 | **[Reflection-Aware Reasoning for Non-Line-of-Sight Pedestrian Localization](https://arxiv.org/abs/2609.27346v1)** | 2026-09-23 | <details><summary>Accep...</summary><p>Accepted at ECCV 2026</p></details> |
-| **[HyperDet: 3D Object Detection with Hyper 4D Radar Point Clouds](https://arxiv.org/abs/2602.11554v5)** | 2026-09-21 | <details><summary>9 pag...</summary><p>9 pages, 3 figures, 6 tables</p></details> |
 
 ## radar vital signs
 | **Title** | **Date** | **Comment** |
