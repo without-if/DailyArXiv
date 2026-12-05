@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 04, 2026
+title: Latest 15 Papers - December 05, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -26,6 +26,7 @@ labels: documentation
 ## millimeter wave radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions](https://arxiv.org/abs/2612.05393v1)** | 2026-12-03 |  |
 | **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v2)** | 2026-11-30 | <details><summary>18 pa...</summary><p>18 pages including supplementary material. Code: https://github.com/rtb-1005/Homer. v2: revised abstract; room median heatmaps (horizontal and vertical) moved to Sec. IV; discussion merged into Sec. V; code link added</p></details> |
 | **[DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching](https://arxiv.org/abs/2611.34453v1)** | 2026-11-25 |  |
 | **[PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113v1)** | 2026-11-24 | <details><summary>11 pa...</summary><p>11 pages, 6 figures, 4 tables</p></details> |
@@ -40,7 +41,6 @@ labels: documentation
 | **[Dirichlet Splatting: Differentiable Rendering for Wave-Based Inverse Problems](https://arxiv.org/abs/2610.00618v1)** | 2026-09-30 | <details><summary>19 pa...</summary><p>19 pages, 13 figures, including appendices. Accepted for publication in ACM Transactions on Graphics</p></details> |
 | **[mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar](https://arxiv.org/abs/2609.34220v2)** | 2026-09-30 |  |
 | **[LoCal-RIO: Radar-Inertial Odometry with Loop-Closure IMU Bias Calibration](https://arxiv.org/abs/2603.14109v4)** | 2026-09-18 | 8 pages, 8 figures |
-| **[4D Radar Perception Algorithms for Autonomous Driving: A Review](https://arxiv.org/abs/2609.19216v1)** | 2026-09-16 | <details><summary>12 pa...</summary><p>12 pages, 9 figures, 5 tables. Submitted to IEEE Sensors Journal</p></details> |
 
 ## FMCW radar
 | **Title** | **Date** | **Comment** |
@@ -64,6 +64,8 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Robust Beamforming Design for Coherent Distributed ISAC with Statistical RCS and Phase Synchronization Uncertainty](https://arxiv.org/abs/2604.02634v2)** | 2026-12-03 |  |
+| **[Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC](https://arxiv.org/abs/2612.05135v1)** | 2026-12-03 |  |
 | **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v2)** | 2026-12-01 |  |
 | **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v2)** | 2026-11-30 | <details><summary>18 pa...</summary><p>18 pages including supplementary material. Code: https://github.com/rtb-1005/Homer. v2: revised abstract; room median heatmaps (horizontal and vertical) moved to Sec. IV; discussion merged into Sec. V; code link added</p></details> |
 | **[Microwave Linear Analog Computer (MiLAC)-Aided MIMO Radar Sensing: Transmit Beamforming Design and DoA Estimation](https://arxiv.org/abs/2605.21020v2)** | 2026-11-30 | <details><summary>Submi...</summary><p>Submitted to IEEE journal</p></details> |
@@ -77,8 +79,6 @@ labels: documentation
 | **[Physics-Based Plausibility Assessment of AI-Predicted Vehicle Parameters for Automotive Radar in Pre-Crash Scenarios](https://arxiv.org/abs/2611.04871v1)** | 2026-11-03 |  |
 | **[Sensing Fast and Distant Targets in Fractional Overspread Channels with Zak-OTFS and Modular Arithmetic](https://arxiv.org/abs/2610.39110v2)** | 2026-10-31 | <details><summary>14 pa...</summary><p>14 pages, 8 figures, 4 tables</p></details> |
 | **[mmPencil: Toward Writing-Style-Independent In-Air Handwriting Recognition via mmWave Radar and Large Vision-Language Model](https://arxiv.org/abs/2610.23419v1)** | 2026-10-16 | <details><summary>Publi...</summary><p>Published in ACM IMWUT, Vol. 9, No. 3, Article 81, 2025; presented at ACM UbiComp 2025. 30 pages</p></details> |
-| **[Statistical Ambiguity-Function-Aware Joint Beamforming and Subcarrier Allocation for MIMO-OFDM ISAC under Random Symbols](https://arxiv.org/abs/2610.21888v1)** | 2026-10-15 | <details><summary>13 pa...</summary><p>13 pages, 9 figures. Submitted to IEEE Transactions on Wireless Communications</p></details> |
-| **[Short Blocks, Fast Sensing: Finite Blocklength Tradeoffs in RIS-Assisted ISAC](https://arxiv.org/abs/2511.02673v3)** | 2026-10-11 | <details><summary>6 pag...</summary><p>6 pages, 3 figures, accepted at IEEE ISAC 2026</p></details> |
 
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
