@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 07, 2026
+title: Latest 15 Papers - December 08, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,9 @@ labels: documentation
 ## mmWave radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar](https://arxiv.org/abs/2612.11655v1)** | 2026-12-07 |  |
+| **[Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds](https://arxiv.org/abs/2612.10279v1)** | 2026-12-07 | <details><summary>Proje...</summary><p>Project page: TEMPER-RELEASE.github.io</p></details> |
+| **[mmEgoHand: Egocentric Hand Pose Estimation and Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU](https://arxiv.org/abs/2501.13805v3)** | 2026-12-06 | <details><summary>16 pa...</summary><p>16 pages, Accepted by IEEE Transactions on Mobile Computing 2026</p></details> |
 | **[PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113v1)** | 2026-11-24 | <details><summary>11 pa...</summary><p>11 pages, 6 figures, 4 tables</p></details> |
 | **[RadarOSV: Unified 3D Scene and Motion Perception from mmWave Radars](https://arxiv.org/abs/2611.30078v1)** | 2026-11-23 |  |
 | **[Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU](https://arxiv.org/abs/2611.26083v1)** | 2026-11-19 | <details><summary>17 pa...</summary><p>17 pages, 12 figures. Code: https://anonymous.4open.science/r/xxxx</p></details> |
@@ -19,13 +22,12 @@ labels: documentation
 | **[RADAR Perception for Dynamic Obstacle Avoidance onboard small-scale Quadrotor UAVs](https://arxiv.org/abs/2608.01855v2)** | 2026-11-06 | <details><summary>Prepr...</summary><p>Preprint. This work has been submitted for possible publication and is currently under review</p></details> |
 | **[4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering](https://arxiv.org/abs/2611.08342v1)** | 2026-11-05 | Under Review |
 | **[Beyond Gait: Person Identification from Millimeter-Wave Point Clouds Across Activities of Daily Living](https://arxiv.org/abs/2609.08818v2)** | 2026-11-05 | <details><summary>v2: R...</summary><p>v2: Revised the activity-identity learning framework, updated experimental comparisons, and improved manuscript presentation</p></details> |
-| **[A Synchronized Tri-Modality Wireless System for Multi-Point Non-Contact Cardiac Monitoring](https://arxiv.org/abs/2611.07358v1)** | 2026-11-05 | 11 pages, 9 figures |
-| **[MITO: A Millimeter-Wave Dataset and Simulator for Non-Line-of-Sight Perception](https://arxiv.org/abs/2502.10259v4)** | 2026-11-05 |  |
-| **[Untangling Dense Crowds with mmWave Radar: From Crowd Semantics to Individual Spatial Behaviors](https://arxiv.org/abs/2608.19357v2)** | 2026-11-03 |  |
 
 ## millimeter wave radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[mmEgoHand: Egocentric Hand Pose Estimation and Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU](https://arxiv.org/abs/2501.13805v3)** | 2026-12-06 | <details><summary>16 pa...</summary><p>16 pages, Accepted by IEEE Transactions on Mobile Computing 2026</p></details> |
+| **[ChirpV2X: Integrated Sensing and Communication (ISAC) with Commodity Automotive Radars](https://arxiv.org/abs/2612.08386v1)** | 2026-12-04 |  |
 | **[UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions](https://arxiv.org/abs/2612.05393v1)** | 2026-12-03 |  |
 | **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v2)** | 2026-11-30 | <details><summary>18 pa...</summary><p>18 pages including supplementary material. Code: https://github.com/rtb-1005/Homer. v2: revised abstract; room median heatmaps (horizontal and vertical) moved to Sec. IV; discussion merged into Sec. V; code link added</p></details> |
 | **[DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching](https://arxiv.org/abs/2611.34453v1)** | 2026-11-25 |  |
@@ -39,8 +41,6 @@ labels: documentation
 | **[You Only Flow Once: Calibrated and Real-Time Radar Pose Estimation with Multi-Hypothesis Normalizing Flows](https://arxiv.org/abs/2608.09579v2)** | 2026-11-03 | <details><summary>Accep...</summary><p>Accepted at the Winter Conference on Applications of Computer Vision (WACV) 2027</p></details> |
 | **[RadarCom: Unlocking Simultaneous Communication and Sensing on Commodity Automotive mmWave Radars](https://arxiv.org/abs/2610.36622v1)** | 2026-10-27 | <details><summary>Accep...</summary><p>Accepted to ACM SenSys 2027. 14 pages</p></details> |
 | **[Dirichlet Splatting: Differentiable Rendering for Wave-Based Inverse Problems](https://arxiv.org/abs/2610.00618v1)** | 2026-09-30 | <details><summary>19 pa...</summary><p>19 pages, 13 figures, including appendices. Accepted for publication in ACM Transactions on Graphics</p></details> |
-| **[mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar](https://arxiv.org/abs/2609.34220v2)** | 2026-09-30 |  |
-| **[LoCal-RIO: Radar-Inertial Odometry with Loop-Closure IMU Bias Calibration](https://arxiv.org/abs/2603.14109v4)** | 2026-09-18 | 8 pages, 8 figures |
 
 ## FMCW radar
 | **Title** | **Date** | **Comment** |
@@ -64,6 +64,8 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar](https://arxiv.org/abs/2612.11655v1)** | 2026-12-07 |  |
+| **[Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds](https://arxiv.org/abs/2612.10279v1)** | 2026-12-07 | <details><summary>Proje...</summary><p>Project page: TEMPER-RELEASE.github.io</p></details> |
 | **[Robust Beamforming Design for Coherent Distributed ISAC with Statistical RCS and Phase Synchronization Uncertainty](https://arxiv.org/abs/2604.02634v2)** | 2026-12-03 |  |
 | **[Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC](https://arxiv.org/abs/2612.05135v1)** | 2026-12-03 |  |
 | **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v2)** | 2026-12-01 |  |
@@ -77,8 +79,6 @@ labels: documentation
 | **[A Synchronized Tri-Modality Wireless System for Multi-Point Non-Contact Cardiac Monitoring](https://arxiv.org/abs/2611.07358v1)** | 2026-11-05 | 11 pages, 9 figures |
 | **[Robust Beamforming Design for Integrated Sensing and Communications with Mutual Coupling Effect](https://arxiv.org/abs/2608.15556v2)** | 2026-11-04 | <details><summary>5 pag...</summary><p>5 pages, 5 figures, submitted to IEEE Wireless Communication Letters, 2026</p></details> |
 | **[Physics-Based Plausibility Assessment of AI-Predicted Vehicle Parameters for Automotive Radar in Pre-Crash Scenarios](https://arxiv.org/abs/2611.04871v1)** | 2026-11-03 |  |
-| **[Sensing Fast and Distant Targets in Fractional Overspread Channels with Zak-OTFS and Modular Arithmetic](https://arxiv.org/abs/2610.39110v2)** | 2026-10-31 | <details><summary>14 pa...</summary><p>14 pages, 8 figures, 4 tables</p></details> |
-| **[mmPencil: Toward Writing-Style-Independent In-Air Handwriting Recognition via mmWave Radar and Large Vision-Language Model](https://arxiv.org/abs/2610.23419v1)** | 2026-10-16 | <details><summary>Publi...</summary><p>Published in ACM IMWUT, Vol. 9, No. 3, Article 81, 2025; presented at ACM UbiComp 2025. 30 pages</p></details> |
 
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
@@ -149,6 +149,7 @@ labels: documentation
 ## radar point cloud
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds](https://arxiv.org/abs/2612.10279v1)** | 2026-12-07 | <details><summary>Proje...</summary><p>Project page: TEMPER-RELEASE.github.io</p></details> |
 | **[Occam's Radar: Relaxed Spectral Point Clouds for Unified Radar Perception](https://arxiv.org/abs/2612.03962v1)** | 2026-12-02 |  |
 | **[RaDiVe: Robust 4D Radar Odometry with Distance-Bounded NDT and Velocity-Discrepancy Point Uncertainty](https://arxiv.org/abs/2607.28045v2)** | 2026-11-17 | <details><summary>8 pag...</summary><p>8 pages, 8 figures, 8 tables</p></details> |
 | **[A2A-UAV: A Multimodal Air-to-Air Dataset for UAV Detection and Identification](https://arxiv.org/abs/2611.21311v1)** | 2026-11-16 | 27 pages, 9 figures |
@@ -163,7 +164,6 @@ labels: documentation
 | **[Adversarial Robustness of Camera-Radar Sensor Fusion for Autonomous Driving](https://arxiv.org/abs/2610.16012v1)** | 2026-10-12 | 25 pages |
 | **[DiFF: Doppler-informed Flow Matching for Human Motion Flow](https://arxiv.org/abs/2609.39098v1)** | 2026-09-30 | <details><summary>IEEE/...</summary><p>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. Code: https://github.com/keroseus/DiFF</p></details> |
 | **[mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar](https://arxiv.org/abs/2609.34220v2)** | 2026-09-30 |  |
-| **[Reflection-Aware Reasoning for Non-Line-of-Sight Pedestrian Localization](https://arxiv.org/abs/2609.27346v1)** | 2026-09-23 | <details><summary>Accep...</summary><p>Accepted at ECCV 2026</p></details> |
 
 ## radar vital signs
 | **Title** | **Date** | **Comment** |
