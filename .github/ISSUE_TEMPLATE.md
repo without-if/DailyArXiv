@@ -7,7 +7,7 @@ labels: documentation
 ## mmWave radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[RadarTwin: Scene-Specific mmWave Radar Simulation and Learning for Mobile Indoor Perception](https://arxiv.org/abs/2606.28396v2)** | 2026-12-10 | <details><summary>15 pa...</summary><p>15 pages, 10 figures, 2 tables. v2: substantially revised and extended</p></details> |
+| **[RadarTwin: Scene-Specific mmWave Radar Simulation and Learning for Mobile Indoor Perception](https://arxiv.org/abs/2606.28396v3)** | 2026-12-14 | <details><summary>v3: a...</summary><p>v3: adding revised acknowledgement</p></details> |
 | **[Efficient mmWave Perception for Through-Occlusion Robotic Retrieval](https://arxiv.org/abs/2612.16163v1)** | 2026-12-10 | <details><summary>8 pag...</summary><p>8 pages, 6 figures, 4 tables. This work has been submitted to the IEEE for possible publication</p></details> |
 | **[Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data](https://arxiv.org/abs/2612.14077v1)** | 2026-12-08 | <details><summary>The p...</summary><p>The project website can be found at https://tartanstar.github.io/</p></details> |
 | **[HumaRadar: A High-Fidelity Differentiable Millimeter-Wave Radar Simulator for Human Sensing](https://arxiv.org/abs/2612.15604v1)** | 2026-12-08 |  |
