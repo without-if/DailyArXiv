@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 17, 2026
+title: Latest 15 Papers - December 18, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,7 @@ labels: documentation
 ## mmWave radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars](https://arxiv.org/abs/2612.28641v1)** | 2026-12-17 |  |
 | **[RadarTwin: Scene-Specific mmWave Radar Simulation and Learning for Mobile Indoor Perception](https://arxiv.org/abs/2606.28396v3)** | 2026-12-14 | <details><summary>v3: a...</summary><p>v3: adding revised acknowledgement</p></details> |
 | **[Efficient mmWave Perception for Through-Occlusion Robotic Retrieval](https://arxiv.org/abs/2612.16163v1)** | 2026-12-10 | <details><summary>8 pag...</summary><p>8 pages, 6 figures, 4 tables. This work has been submitted to the IEEE for possible publication</p></details> |
 | **[Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data](https://arxiv.org/abs/2612.14077v1)** | 2026-12-08 | <details><summary>The p...</summary><p>The project website can be found at https://tartanstar.github.io/</p></details> |
@@ -21,7 +22,6 @@ labels: documentation
 | **[mmTherm: Absolute 3D Human Pose Estimation from Low-Resolution Thermal Images and mmWave Radar](https://arxiv.org/abs/2611.23477v1)** | 2026-11-17 |  |
 | **[Floorplan-Context-Aware Cross-Environment Human Activity Recognition from mmWave Radar Point Clouds](https://arxiv.org/abs/2611.19640v1)** | 2026-11-14 | <details><summary>Submi...</summary><p>Submitted to ICASSP 2027</p></details> |
 | **[Terrain Perception for Agricultural UAVs in Complex Farmland via Rotating mmWave Radar](https://arxiv.org/abs/2605.01340v2)** | 2026-11-10 |  |
-| **[RaMOD: Moving-Object Detection from Raw mmWave Radar Cubes under Ego Motion](https://arxiv.org/abs/2611.13271v1)** | 2026-11-09 |  |
 
 ## millimeter wave radar
 | **Title** | **Date** | **Comment** |
@@ -83,6 +83,7 @@ labels: documentation
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks](https://arxiv.org/abs/2612.27306v1)** | 2026-12-16 | 13 pages, 11 figures |
 | **[Passive, Frequency-Coded Wireless Moisture Sensors Enabled by High-Performance Guided-SAW Resonators](https://arxiv.org/abs/2612.21222v1)** | 2026-12-13 |  |
 | **[Dynamic View Selection for ISCC-enabled Vertical Federated Edge Learning](https://arxiv.org/abs/2612.15772v1)** | 2026-12-09 | <details><summary>Accep...</summary><p>Accepted by INFOCOM 2027</p></details> |
 | **[OctoSense: Building a Unified Ecosystem for Open-Source Wireless Sensing](https://arxiv.org/abs/2610.12405v2)** | 2026-12-02 | <details><summary>12 pa...</summary><p>12 pages, 12 figures, 4 tables. Accepted to ACM/IEEE SenSys 2027</p></details> |
@@ -97,7 +98,6 @@ labels: documentation
 | **[Memento: Communicating Sensor Observations Through Shared Memory](https://arxiv.org/abs/2610.19227v1)** | 2026-10-13 |  |
 | **[A Hardware-Partitioned micro-ROS Mini-Vehicle for Operator-Supervised Neural Driving](https://arxiv.org/abs/2610.15966v1)** | 2026-10-11 |  |
 | **[MSE Minimization for Movable Antenna Enhanced Wireless Sensing via Array Geometry Optimization](https://arxiv.org/abs/2610.14882v1)** | 2026-10-10 |  |
-| **[Movable Antenna-Enabled Multi-Target Sensing: Sidelobe Suppression via Position Optimization](https://arxiv.org/abs/2610.08008v1)** | 2026-10-06 |  |
 
 ## RF sensing
 | **Title** | **Date** | **Comment** |
@@ -150,6 +150,7 @@ labels: documentation
 ## radar point cloud
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars](https://arxiv.org/abs/2612.28641v1)** | 2026-12-17 |  |
 | **[Threshold sampling of the auroral electric field: coherent radar echo detection as a Cox process](https://arxiv.org/abs/2612.21145v1)** | 2026-12-13 | <details><summary>Follo...</summary><p>Follow-up to DOI 10.1103/6799-35ms</p></details> |
 | **[Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration](https://arxiv.org/abs/2612.16572v1)** | 2026-12-10 | <details><summary>20 pa...</summary><p>20 pages. Accepted by AAAI 2027. Extended version with technical appendices</p></details> |
 | **[A2A-UAV: A Multimodal Air-to-Air Dataset for UAV Detection and Identification](https://arxiv.org/abs/2611.21311v2)** | 2026-12-09 | 27 pages, 9 figures |
@@ -164,7 +165,6 @@ labels: documentation
 | **[You Only Flow Once: Calibrated and Real-Time Radar Pose Estimation with Multi-Hypothesis Normalizing Flows](https://arxiv.org/abs/2608.09579v2)** | 2026-11-03 | <details><summary>Accep...</summary><p>Accepted at the Winter Conference on Applications of Computer Vision (WACV) 2027</p></details> |
 | **[Refining Roadside 4D Radar Vehicle Classification Using Point-Cloud Dispersion](https://arxiv.org/abs/2611.02147v1)** | 2026-11-01 |  |
 | **[Radar-Based 3D Human Pose Estimation via Motion-Aware Pose Initialization and Observation-Guided Refinement](https://arxiv.org/abs/2610.27774v1)** | 2026-10-20 | <details><summary>15 pa...</summary><p>15 pages, 5 figures, 8 tables</p></details> |
-| **[Adversarial Robustness of Camera-Radar Sensor Fusion for Autonomous Driving](https://arxiv.org/abs/2610.16012v1)** | 2026-10-12 | 25 pages |
 
 ## radar vital signs
 | **Title** | **Date** | **Comment** |
