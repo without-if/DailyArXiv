@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 24, 2026
+title: Latest 15 Papers - December 25, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -64,6 +64,7 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135v1)** | 2026-12-24 |  |
 | **[A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO](https://arxiv.org/abs/2612.37367v1)** | 2026-12-22 | IEEE ISAC Conference |
 | **[RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding](https://arxiv.org/abs/2612.32980v1)** | 2026-12-20 | <details><summary>6 pag...</summary><p>6 pages, 1 figure, 4 tables. Published at HumanSys 2026</p></details> |
 | **[Learning under Target-Dependent Erasure: Risk Laws and Shift Propagation in Millimeter-Wave Pose Sensing](https://arxiv.org/abs/2612.29965v1)** | 2026-12-18 |  |
@@ -78,11 +79,11 @@ labels: documentation
 | **[Robust Beamforming Design for Coherent Distributed ISAC with Statistical RCS and Phase Synchronization Uncertainty](https://arxiv.org/abs/2604.02634v2)** | 2026-12-03 |  |
 | **[Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC](https://arxiv.org/abs/2612.05135v1)** | 2026-12-03 |  |
 | **[AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754v2)** | 2026-12-01 |  |
-| **[HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms](https://arxiv.org/abs/2611.36809v2)** | 2026-11-30 | <details><summary>18 pa...</summary><p>18 pages including supplementary material. Code: https://github.com/rtb-1005/Homer. v2: revised abstract; room median heatmaps (horizontal and vertical) moved to Sec. IV; discussion merged into Sec. V; code link added</p></details> |
 
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[A massive MIMO-based CSI Dataset for Wireless UE Tracking](https://arxiv.org/abs/2612.40084v1)** | 2026-12-23 | <details><summary>To be...</summary><p>To be published in IEEE CloudNet 2026 Conference Proceedings</p></details> |
 | **[Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks](https://arxiv.org/abs/2612.27306v1)** | 2026-12-16 | 13 pages, 11 figures |
 | **[Passive, Frequency-Coded Wireless Moisture Sensors Enabled by High-Performance Guided-SAW Resonators](https://arxiv.org/abs/2612.21222v1)** | 2026-12-13 |  |
 | **[Dynamic View Selection for ISCC-enabled Vertical Federated Edge Learning](https://arxiv.org/abs/2612.15772v1)** | 2026-12-09 | <details><summary>Accep...</summary><p>Accepted by INFOCOM 2027</p></details> |
@@ -97,7 +98,6 @@ labels: documentation
 | **[Movable Antenna-Enabled Near-Field Localization: A Moment-Based Approach](https://arxiv.org/abs/2610.21191v2)** | 2026-10-16 | 6 pages, 4 figures |
 | **[Memento: Communicating Sensor Observations Through Shared Memory](https://arxiv.org/abs/2610.19227v1)** | 2026-10-13 |  |
 | **[A Hardware-Partitioned micro-ROS Mini-Vehicle for Operator-Supervised Neural Driving](https://arxiv.org/abs/2610.15966v1)** | 2026-10-11 |  |
-| **[MSE Minimization for Movable Antenna Enhanced Wireless Sensing via Array Geometry Optimization](https://arxiv.org/abs/2610.14882v1)** | 2026-10-10 |  |
 
 ## RF sensing
 | **Title** | **Date** | **Comment** |
