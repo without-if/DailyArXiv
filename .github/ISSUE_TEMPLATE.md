@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 29, 2026
+title: Latest 15 Papers - December 30, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -45,6 +45,7 @@ labels: documentation
 ## FMCW radar
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Real-Time Radar Semantic and Panoptic Scene Understanding](https://arxiv.org/abs/2610.26816v2)** | 2026-12-29 |  |
 | **[Multi-Beam GRIN Luneburg Lens Antenna for Millimeter-Wave Radar Sensing](https://arxiv.org/abs/2612.41605v1)** | 2026-12-25 | <details><summary>Publi...</summary><p>Published version of a peer-reviewed article in Reviews of Electromagnetics, EuCAP 2026 Special Issue. Official publication: https://www.euraap.org/roe-vol5-26006</p></details> |
 | **[Reliability-Aware Contactless Electrocardiogram Monitoring via End-to-End Learning From Raw FMCW Radar Signals](https://arxiv.org/abs/2612.30614v1)** | 2026-12-18 | <details><summary>13 pa...</summary><p>13 pages, 7 figures, 9 tables</p></details> |
 | **[Sensor-Stack Limits on Contactless In-Bed Body Position: A 20-Subject Multimodal Radar + Thermal LOSO Characterization](https://arxiv.org/abs/2606.23534v3)** | 2026-11-23 | <details><summary>SPMB ...</summary><p>SPMB 2026. (c) 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works</p></details> |
@@ -58,12 +59,12 @@ labels: documentation
 | **[Doppler-aided Position-Velocity Tracking of Hidden Objects using mmWave Radar](https://arxiv.org/abs/2610.34085v1)** | 2026-10-25 | 8 pages, 8 figures |
 | **[Multi-Functional Chirp Signalling for Next-Generation Multi-Carrier Wireless Networks: Communications, Sensing and ISAC Perspectives](https://arxiv.org/abs/2508.06022v3)** | 2026-10-23 | <details><summary>9 pag...</summary><p>9 pages, 6 figures, submitted to IEEE Wireless Communications</p></details> |
 | **[Resilient Decentralized Radar-LiDAR-Inertial Odometry in Challenging Subterranean Environments](https://arxiv.org/abs/2610.35363v1)** | 2026-10-23 |  |
-| **[Real-Time Radar Semantic and Panoptic Scene Understanding](https://arxiv.org/abs/2610.26816v1)** | 2026-10-19 |  |
 | **[Embedded Bare-Metal Radar-Inertial Odometry](https://arxiv.org/abs/2610.07278v1)** | 2026-10-05 |  |
 
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors](https://arxiv.org/abs/2612.46448v1)** | 2026-12-29 |  |
 | **[Multi-Beam GRIN Luneburg Lens Antenna for Millimeter-Wave Radar Sensing](https://arxiv.org/abs/2612.41605v1)** | 2026-12-25 | <details><summary>Publi...</summary><p>Published version of a peer-reviewed article in Reviews of Electromagnetics, EuCAP 2026 Special Issue. Official publication: https://www.euraap.org/roe-vol5-26006</p></details> |
 | **[DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135v1)** | 2026-12-24 |  |
 | **[A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO](https://arxiv.org/abs/2612.37367v1)** | 2026-12-22 | IEEE ISAC Conference |
@@ -78,7 +79,6 @@ labels: documentation
 | **[RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar](https://arxiv.org/abs/2612.11655v1)** | 2026-12-07 |  |
 | **[Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds](https://arxiv.org/abs/2612.10279v1)** | 2026-12-07 | <details><summary>Proje...</summary><p>Project page: TEMPER-RELEASE.github.io</p></details> |
 | **[Robust Beamforming Design for Coherent Distributed ISAC with Statistical RCS and Phase Synchronization Uncertainty](https://arxiv.org/abs/2604.02634v2)** | 2026-12-03 |  |
-| **[Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC](https://arxiv.org/abs/2612.05135v1)** | 2026-12-03 |  |
 
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
@@ -150,7 +150,7 @@ labels: documentation
 ## radar point cloud
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[RaTrack2: Revisiting Moving Object Detection and Tracking with 4D Radar Point Cloud](https://arxiv.org/abs/2612.42403v1)** | 2026-12-25 |  |
+| **[RaTrack2: Revisiting Moving Object Detection and Tracking with 4D Radar Point Cloud](https://arxiv.org/abs/2612.42403v2)** | 2026-12-29 |  |
 | **[RaDiVe: Robust 4D Radar Odometry with Distance-Bounded NDT and Velocity-Discrepancy Point Uncertainty](https://arxiv.org/abs/2607.28045v3)** | 2026-12-22 | <details><summary>8 pag...</summary><p>8 pages, 8 figures, 8 tables</p></details> |
 | **[UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry](https://arxiv.org/abs/2604.13584v3)** | 2026-12-18 | <details><summary>Accep...</summary><p>Accepted to IEEE Robotics and Automation Letters (RA-L). Project page: https://rpl-cmu.github.io/unrio/</p></details> |
 | **[ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency](https://arxiv.org/abs/2612.29900v1)** | 2026-12-18 | <details><summary>Accep...</summary><p>Accepted for publication at the 2027 IEEE Symposium Series on Computational Intelligence (SSCI), Gold Coast, Australia, 14-17 February 2027</p></details> |
