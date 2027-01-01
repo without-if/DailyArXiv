@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 31, 2026
+title: Latest 15 Papers - January 01, 2027
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -64,6 +64,7 @@ labels: documentation
 ## radar sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Statistical Ambiguity-Function-Aware Joint Beamforming and Subcarrier Allocation for MIMO-OFDM ISAC under Random Symbols](https://arxiv.org/abs/2610.21888v2)** | 2026-12-31 | <details><summary>Submi...</summary><p>Submitted to IEEE Transactions on Wireless Communications</p></details> |
 | **[RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors](https://arxiv.org/abs/2612.46448v2)** | 2026-12-30 |  |
 | **[RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization](https://arxiv.org/abs/2612.46452v2)** | 2026-12-30 |  |
 | **[Multi-Beam GRIN Luneburg Lens Antenna for Millimeter-Wave Radar Sensing](https://arxiv.org/abs/2612.41605v1)** | 2026-12-25 | <details><summary>Publi...</summary><p>Published version of a peer-reviewed article in Reviews of Electromagnetics, EuCAP 2026 Special Issue. Official publication: https://www.euraap.org/roe-vol5-26006</p></details> |
@@ -78,11 +79,12 @@ labels: documentation
 | **[Explainable Cross-Modal Foundation Model for ISAC Channel Estimation](https://arxiv.org/abs/2612.14490v1)** | 2026-12-09 | <details><summary>To be...</summary><p>To be published in IEEE Journal of Selected Topics in Signal Processing</p></details> |
 | **[Holographic Bio-Radar for Spatiotemporal Fine-Grained Physiological Sensing: A Survey](https://arxiv.org/abs/2612.12766v1)** | 2026-12-08 | <details><summary>18 pa...</summary><p>18 pages, 6 figures, 3 tables</p></details> |
 | **[RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar](https://arxiv.org/abs/2612.11655v1)** | 2026-12-07 |  |
-| **[Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds](https://arxiv.org/abs/2612.10279v1)** | 2026-12-07 | <details><summary>Proje...</summary><p>Project page: TEMPER-RELEASE.github.io</p></details> |
 
 ## wireless sensing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing](https://arxiv.org/abs/2612.49949v1)** | 2026-12-31 | <details><summary>14 pa...</summary><p>14 pages, 15 figures. Under review at CVPR 2027</p></details> |
+| **[Wireless Sensing for Sleep Bruxism Monitoring: What Radar Measures and What Needs Validation](https://arxiv.org/abs/2612.49575v1)** | 2026-12-31 | 3 figures, 3 tables |
 | **[A massive MIMO-based CSI Dataset for Wireless UE Tracking](https://arxiv.org/abs/2612.40084v1)** | 2026-12-23 | <details><summary>To be...</summary><p>To be published in IEEE CloudNet 2026 Conference Proceedings</p></details> |
 | **[Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks](https://arxiv.org/abs/2612.27306v1)** | 2026-12-16 | 13 pages, 11 figures |
 | **[Passive, Frequency-Coded Wireless Moisture Sensors Enabled by High-Performance Guided-SAW Resonators](https://arxiv.org/abs/2612.21222v1)** | 2026-12-13 |  |
@@ -96,8 +98,6 @@ labels: documentation
 | **[Multistatic ISAC with Deep Learning-Based Clutter Suppression for 5G and Beyond](https://arxiv.org/abs/2610.40586v1)** | 2026-10-29 |  |
 | **[Revolutionizing 6G Wireless Networks with RISs: Enhancements in Sensing and Communications](https://arxiv.org/abs/2610.27695v2)** | 2026-10-29 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, accepted by IEEE Communications Magazine</p></details> |
 | **[Movable Antenna-Enabled Near-Field Localization: A Moment-Based Approach](https://arxiv.org/abs/2610.21191v2)** | 2026-10-16 | 6 pages, 4 figures |
-| **[Memento: Communicating Sensor Observations Through Shared Memory](https://arxiv.org/abs/2610.19227v1)** | 2026-10-13 |  |
-| **[A Hardware-Partitioned micro-ROS Mini-Vehicle for Operator-Supervised Neural Driving](https://arxiv.org/abs/2610.15966v1)** | 2026-10-11 |  |
 
 ## RF sensing
 | **Title** | **Date** | **Comment** |
